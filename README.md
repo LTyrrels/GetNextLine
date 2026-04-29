@@ -2,13 +2,9 @@
 
 # Description
 The point of this exercice was to created our own function of get next line.
-
 # Instructions
-To use the library you should:
- - Use "make" command
- - The file should be created.
- - You can also clear the files with the "make fclean" command.
-
+Compile all the files with flags
+ - cc -Wall -Werror -Wextra *.c *.h
 # Ressources
  - Man (man function)
  - Google
